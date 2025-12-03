@@ -1,1 +1,7 @@
-"Data/*.csv" 
+# Ignore large data and temp files
+Data/*.csv
+Data/*.zip
+*.pbix
+*.ipynb_checkpoints/
+__pycache__/
+.DS_Store
