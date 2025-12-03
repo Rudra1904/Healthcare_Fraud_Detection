@@ -8,14 +8,19 @@ This project aims to detect fraudulent healthcare claims through data analytics,
 OBJECTIVES
 
 •	Detect potential fraud in healthcare claims.
+
 •	Identify high-risk providers and claim patterns.
+
 •	Build automated insights through machine learning and dashboards.
 
 TOOLS AND TECHNOLOGIES
 
 •	Languages: Python (Pandas, Numpy, XGBoost)
+
 •	Visualization: Power BI
+
 •	IDE: Jupyter Notebook, Visual Studio Code
+
 •	Documentation: MS Word, Excel
 
 PROJECT WORKFLOW
@@ -29,21 +34,29 @@ PROJECT WORKFLOW
 KEY FINDINGS
 
 •	Fraudulent claims are 1.8x more expensive than genuine ones.
+
 •	10 providers contribute to nearly 60 percent of total fraudulent payouts.
+
 •	Fraud correlates with longer hospital stays and complex patient conditions.
+
 •	Fraud detection accuracy improved from 60 percent to 90 percent.
 
 KPIs
 
 •	Total Fraud Percentage
+
 •	Average Claim Duration
+
 •	Average Reimbursement
+
 •	Fraud by Provider and Category
 
 PROJECT IMPACT
 
 •	Increased fraud detection accuracy by 30 percent.
+
 •	Reduced manual audit time by 50 percent.
+
 •	Potential savings of millions through targeted fraud prevention.
 
 BUSINESS VALUE
